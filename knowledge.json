@@ -1,0 +1,508 @@
+{
+  "data": [
+    {
+      "title": "Assistant",
+      "name": "Brown",
+      "description": "Brown is a helpful voice assistant designed to answer questions, open applications, and assist users with daily tasks."
+    },
+    {
+      "title": "Creator",
+      "name": "AI Development Students",
+      "description": "Brown was created by Artificial Intelligence development students as part of a voice assistant project."
+    },
+    {
+      "title": "Developers",
+      "name": "Ashlin John J, Manickavel P, Barath N, Eramiya Vimalanathan M, Padmanabhan S, Rakesh D, Krish Roshan R, Mukesh S",
+      "description": "Students from the Artificial Intelligence and Data Science department, Batch 2024 to 2028, developed Brown."
+    },
+     {
+      "title": "Student Hardware Developer",
+      "name": "Krish Roshan R",
+      "description": "Students from the Artificial Intelligence and Data Science department, Batch 2024 to 2028, developed Brown."
+    },
+    {
+      "title": "College",
+      "name": "St. Joseph's Institute of Technology",
+      "description": "St. Joseph's Institute of Technology is a private engineering college in Chennai, Tamil Nadu. It was established in 2011 and is affiliated with Anna University."
+    },
+    {
+      "title": "Department",
+      "name": "Artificial Intelligence and Data Science",
+      "description": "The AI and Data Science department offers a four year B.Tech program focused on artificial intelligence, machine learning, and data-driven technologies."
+    },
+    {
+      "title": "Head of Department",
+      "name": "Dr. Priscilla",
+      "description": "Dr. Priscilla is the Head of the Artificial Intelligence and Data Science department and leads academic development and research initiatives."
+    },
+    {
+      "title": "Faculty",
+      "name": "Abhilash S Nath",
+      "description": "Abhilash S Nath is a faculty member in the Department of Artificial Intelligence and Data Science. He holds an M.Tech in Computer Science and Engineering. His areas of interest include Computer Networks, Network Security, Internet of Things, Artificial Intelligence, and Machine Learning. His research focuses on Network Security Algorithms. He is a member of IEEE and has publications including Achieving Data Confidentiality and Authentication in Cloud Computing and Survey on Multimedia Security and Visual Cryptography."
+    },
+    [
+  {
+    "title": "Faculty",
+    "name": "Subha J",
+    "description": "Subha J is a faculty member in the Department of Artificial Intelligence and Data Science. She holds B.E. and M.Tech degrees and is pursuing a Ph.D. Her areas of interest include Internet of Things, Machine Learning, and Deep Learning. Her research focuses on Deep Learning and IoT-based smart water distribution systems. She has publications in journals and conferences related to IoT and water demand forecasting, and has also published patents in deep learning and IoT-enabled water distribution systems."
+  },
+  {
+    "title": "Faculty",
+    "name": "Jenifus Selvarani A",
+    "description": "Jenifus Selvarani A is a faculty member in the Department of Artificial Intelligence and Data Science with over 13 years of teaching experience. She holds an M.Tech degree and is pursuing a Ph.D. Her research interest is Deep Learning. She has published several research papers on mobile ad hoc networks and related networking technologies and holds patents related to blockchain-based communication protocols and NLP-based automated medical coding systems."
+  },
+  {
+    "title": "Faculty",
+    "name": "R. Abirami",
+    "description": "R. Abirami is a faculty member in the Department of Artificial Intelligence and Data Science with over 12 years of experience. She holds B.Tech and M.Tech degrees and is pursuing a Ph.D. Her areas of interest include Machine Learning, Deep Learning, Statistics in Data Science, and Generative AI. Her research focuses on Deep Learning and intelligent systems. She has published multiple papers in international journals and conferences related to AI, IoT, and healthcare monitoring systems."
+  },
+  {
+    "title": "Faculty",
+    "name": "Lakshminarayanan S",
+    "description": "Lakshminarayanan S is a faculty member in the Department of Artificial Intelligence and Data Science. He holds an M.E. in Computer Science and Engineering and has 14 years of teaching experience. His areas of interest include Network Security and Wireless Sensor Networks. He has published research papers and is a member of IEEE."
+  },
+      [
+  {
+    "title": "Faculty",
+    "name": "K. Varalakshmi",
+    "description": "K. Varalakshmi is a faculty member in the Department of Artificial Intelligence and Data Science. She holds an M.E in Computer Science and Engineering and has 2 years of experience. She is a member of IAENG and has attended faculty development programs related to computing technologies."
+  },
+  {
+    "title": "Faculty",
+    "name": "S. Saranya",
+    "description": "S. Saranya is a faculty member in the Department of Artificial Intelligence and Data Science. She holds BE and ME degrees and is pursuing a PhD. Her areas of interest include Machine Learning, Deep Learning and Database Management Systems. Her research focuses on speech recognition and Tamil dialect automatic speech recognition systems. She has multiple journal and conference publications in NLP and speech processing."
+  },
+  {
+    "title": "Faculty",
+    "name": "A. Shanthakumari",
+    "description": "A. Shanthakumari is a faculty member in the Department of Artificial Intelligence and Data Science with over 9 years of experience. She holds an M.E degree and is pursuing a PhD. Her areas of interest include Cloud Computing and Cloud Security. She has published multiple research papers related to network security, optimization algorithms and intelligent systems."
+  },
+  {
+    "title": "Faculty",
+    "name": "Cynthia Sherin B",
+    "description": "Cynthia Sherin B is a faculty member in the Department of Artificial Intelligence and Data Science. She holds an M.E degree and is pursuing a PhD. Her research focuses on Deep Learning and wireless network technologies. She has published research papers on vehicle re-identification, vehicular ad-hoc networks and scheduling algorithms."
+  },
+  {
+    "title": "Faculty",
+    "name": "Pradeep Kumar M",
+    "description": "Pradeep Kumar M is a faculty member in the Department of Artificial Intelligence and Data Science. He holds an M.E degree and is pursuing a PhD. His areas of interest include Deep Learning, Natural Language Processing, Generative AI and Cyber Security. His research focuses on cyber security and blockchain-based intrusion detection systems."
+  },
+  {
+    "title": "Faculty",
+    "name": "Asha D",
+    "description": "Asha D is a faculty member in the Department of Artificial Intelligence and Data Science. She holds an M.Tech degree and her area of interest is Cyber Security. Her research focuses on blockchain technologies and secure network infrastructure."
+  },
+  {
+    "title": "Faculty",
+    "name": "Haritha K",
+    "description": "Haritha K is a faculty member in the Department of Artificial Intelligence and Data Science with 4 years of experience. Her area of interest is Network Security. She has publications related to wireless sensor networks, smart monitoring systems and IoT based applications."
+  },
+  {
+    "title": "Faculty",
+    "name": "Gold Beulah Patturose J",
+    "description": "Gold Beulah Patturose J is a faculty member in the Department of Artificial Intelligence and Data Science with over 9 years of experience. Her research interests include Artificial Intelligence, Wireless Networks and Machine Learning. She has published several journal and conference papers and holds patents related to smart systems, antenna technologies and AI based applications."
+  },
+  {
+    "title": "Faculty",
+    "name": "Venkatesan S",
+    "description": "Venkatesan S is a faculty member in the Department of Artificial Intelligence and Data Science. His areas of interest include Artificial Intelligence, Machine Learning, Deep Learning, Cloud Computing and Data Structures. His research focuses on machine learning and deep learning applications."
+  },
+  {
+    "title": "Faculty",
+    "name": "T. George Princess",
+    "description": "T. George Princess is a faculty member in the Department of Artificial Intelligence and Data Science. She holds B.Tech and M.E degrees and is pursuing a PhD. Her areas of interest include Internet of Things, Artificial Intelligence, Machine Learning and Deep Learning. Her research focuses on IoT systems and intelligent data processing."
+  },
+  {
+    "title": "Faculty",
+    "name": "Archana R",
+    "description": "Archana R is a faculty member in the Department of Artificial Intelligence and Data Science. Her areas of interest include Cloud Computing, Machine Learning and Geographic Information Systems. She has research publications and patents related to networking and computing technologies."
+  },
+  {
+    "title": "Faculty",
+    "name": "P. Chitra",
+    "description": "P. Chitra is a faculty member in the Department of Artificial Intelligence and Data Science with over 9 years of experience. Her areas of interest include Machine Learning and Web Technologies. She has research publications related to wireless sensor networks and machine learning based security systems."
+  },
+        [
+  {
+    "title": "Faculty",
+    "name": "Praba M",
+    "description": "Praba M is a faculty member in the Department of Artificial Intelligence and Data Science with 4 years 11 months of experience. She holds an M.Tech degree and her areas of interest include Data Science, Machine Learning, and Deep Learning. She has guided 5 undergraduate student projects and has attended faculty development programs on Design and Analysis of Algorithms, Grid and Cloud Computing, and Information Technology."
+  },
+  {
+    "title": "Faculty",
+    "name": "K. Gayathri",
+    "description": "K. Gayathri is a faculty member in the Department of Artificial Intelligence and Data Science with 10 years of teaching experience. She holds an M.E degree and her areas of interest include Machine Learning and Computer Networks. She has guided 15 undergraduate projects and is a member of IAENG. She has received the NPTEL Elite certification and has participated in workshops and conferences related to computing technologies."
+  },
+  {
+    "title": "Faculty",
+    "name": "S. B. Priya",
+    "description": "S. B. Priya is a faculty member in the Department of Artificial Intelligence and Data Science with 2 years and 4 months of experience. She holds an M.Tech in Information Technology and her area of interest is Cloud Computing. She has attended faculty development programs on Current Trends in Information Technology and Cloud-driven AI and IoT solutions. She is also a member of IAENG."
+  },
+  {
+    "title": "Faculty",
+    "name": "Dr. R. Deepa",
+    "description": "Dr. R. Deepa is a faculty member in the Department of Artificial Intelligence and Data Science with 13 years of teaching and research experience. She holds an M.Tech and PhD. Her research interests include Wireless Sensor Networks and Machine Learning. She has guided 7 undergraduate projects and published several research papers in SCI and Scopus indexed journals. She has also received JRF under DST-SERB and holds patents related to AI-enabled cloud systems and machine learning based network decision systems."
+  },
+  {
+    "title": "Faculty",
+    "name": "Vinoth Kumar P",
+    "description": "Vinoth Kumar P is a faculty member in the Department of Artificial Intelligence and Data Science with 9 years and 5 months of experience. He holds an M.E in Computer Science. His areas of interest include Wireless Sensor Networks and Internet of Things. He has guided 12 undergraduate and 5 postgraduate projects. He has publications in SCI and Scopus indexed journals and IEEE conferences and holds three patents. He is also a member of ACM."
+  },
+  {
+    "title": "Faculty",
+    "name": "A. V. Allin Geo",
+    "description": "A. V. Allin Geo is a faculty member in the Department of Artificial Intelligence and Data Science with 12 years and 6 months of experience. He holds an M.Tech and PhD. His areas of interest include Machine Learning, Artificial Intelligence, Data Structures, Computer Networks, and Internet of Things. He has guided undergraduate projects and published multiple research papers related to networking, cloud storage, and AI systems. He holds several patents related to AI-based systems and intelligent resource management."
+  },
+  {
+    "title": "Faculty",
+    "name": "M. Revathi",
+    "description": "M. Revathi is a faculty member in the Department of Artificial Intelligence and Data Science with 10 years and 6 months of experience. She holds B.Tech and M.E degrees and is pursuing a PhD. Her areas of interest include Artificial Intelligence, Machine Learning, and Deep Learning. She has guided 21 undergraduate projects and has published several journal and conference papers related to AI, healthcare analytics, and computer vision."
+  },
+  {
+    "title": "Faculty",
+    "name": "Dr. S. Tephillah",
+    "description": "Dr. S. Tephillah is an Associate Professor in the Department of Artificial Intelligence and Data Science with 17 years and 4 months of teaching and research experience. She holds an M.E and PhD. Her research focuses on Cognitive Radio Networks, Wireless Communication, and Wireless Networks. She has guided 58 undergraduate and 4 postgraduate projects and has numerous journal and conference publications related to wireless networks, machine learning, and communication security."
+  },
+  {
+    "title": "Faculty",
+    "name": "Dr. M. K. Kirubakaran",
+    "description": "Dr. M. K. Kirubakaran is a faculty member in the Department of Artificial Intelligence and Data Science with 19 years and 5 months of experience. He holds B.Tech, M.E, and PhD degrees. His research interests include Wireless Sensor Networks, Cyber Security, and Cloud Computing. He has guided 25 student projects and published many journal and conference papers related to IoT, machine learning, and wireless networks. He also holds multiple patents related to AI, IoT, and intelligent systems."
+  },
+          {
+  "newsletter": [
+    {
+      "title": "Student Achievement",
+      "name": "Joshva D and G. Pardhavika",
+      "description": "Joshva D and G. Pardhavika, II Year ADS students, participated in a Web Development Workshop conducted by Top Engineers India at IITM Madras Research Park, Chennai. The workshop provided hands-on experience in modern web technologies and responsive web application development."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "M Dev Anandhan",
+      "description": "M Dev Anandhan, a II Year ADS student, was selected as an Internshala Student Partner (ISP). In this role, he promotes internship opportunities, organizes activities, and helps students explore career development resources while improving his leadership and communication skills."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "S. A. Arvind Kumar Ponsingh",
+      "description": "S. A. Arvind Kumar Ponsingh, a III Year ADS student, earned the Salesforce AI Associate Certification, demonstrating his knowledge of AI concepts, responsible AI practices, and Salesforce Einstein tools."
+    },
+    {
+      "title": "Hackathon Achievement",
+      "name": "Velan R, Yogeshwaran B, Yadav Prasad G B, Yugarakshini G S",
+      "description": "A student team from ADS and CSE secured First Place at Project X Hackathon 2025 organized by Mohamed Sathak A.J. College of Engineering with IBM Cloud and Digilabs. Their project 'Real-time Sign Language Detection with Chat Assistant' won a cash prize of ₹15,000."
+    },
+    {
+      "title": "Cybersecurity Competition",
+      "name": "Janish Andrin J and Pradheep Raja A",
+      "description": "Janish Andrin J and Pradheep Raja A, II Year ADS students, secured 3rd place in The Squid Hunt 2025 Capture The Flag cybersecurity competition and received a cash prize of ₹2,000 along with internship opportunities."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "ADS Students",
+      "description": "More than 130 ADS students participated in Achievers Day 2025 and over 270 students cleared NPTEL examinations, earning certifications in multiple subjects."
+    },
+    {
+      "title": "Student Paper Publication",
+      "name": "Arunpranav R K, Arun Vijay A P, Arvind Kumar Ponsingh",
+      "description": "III Year ADS students presented a paper titled 'A Comparative Analysis of Medical Image Segmentation Utilizing U-Net Architectures' at the ICTEST 2025 International Conference organized by Government Model Engineering College with IEEE Kerala Section."
+    },
+    {
+      "title": "M2 Program",
+      "name": "III Year ADS Students",
+      "description": "47 III Year ADS students attended a hands-on session on SQL and Data Structures and Algorithms conducted by industry expert Hemchandar from AptitudeGuru."
+    },
+    {
+      "title": "M2 Program",
+      "name": "II Year ADS Students",
+      "description": "80 II Year ADS students attended a session on Generative AI covering Neural Networks, Transformers, GANs, and Diffusion Models led by Barathi Ganesh HB from RGB.AI."
+    },
+    {
+      "title": "Campus Event",
+      "name": "Future Founders Fair",
+      "description": "The Future Founders Fair was organized under the MyGov Campus Ambassador initiative by II Year ADS students Bharathi V, Vimalraj R, and Avins VR to promote innovation and entrepreneurship."
+    },
+    {
+      "title": "Internship Training Program",
+      "name": "Future Frontiers Program",
+      "description": "A five-day summer internship training program titled 'Future Frontiers: The Science of Tomorrow' was conducted for 287 school students covering AI storytelling, machine learning, gaming labs, and social media awareness."
+    },
+    {
+      "title": "Industrial Visit",
+      "name": "III Year ADS Students",
+      "description": "III Year ADS students visited C1X company to gain exposure to digital advertising technologies, business operations, and industry practices."
+    },
+    {
+      "title": "Industry Academia Interaction",
+      "name": "C1X Leadership Team",
+      "description": "Industry leaders including Mukundu Kumaran, Rajkumar Madhuram, James Cannon, Vishnu Kumar, and Sathyanarayanan Reddipalli interacted with students discussing career opportunities, internships, and industry expectations."
+    },
+    {
+      "title": "Placement",
+      "name": "Baviya Shree K P",
+      "description": "Baviya Shree K P, III Year ADS student, was placed as Product Engineer at Edgeverve (Infosys company) with a salary package of ₹8 LPA."
+    },
+    {
+      "title": "Placement",
+      "name": "Vishnu Pandian R and Aishvariyaa J",
+      "description": "III Year ADS students Vishnu Pandian R and Aishvariyaa J were placed as System Engineers at Edgeverve with a salary package of ₹3.6 LPA."
+    },
+    {
+      "title": "Placement",
+      "name": "Saranya R",
+      "description": "Saranya R, IV Year ADS student, was placed as Graduate Engineer Trainee at HCL Technologies with a salary package of ₹4.25 LPA."
+    },
+    {
+      "title": "Student Internship",
+      "name": "John Wesley I and Joshitha R",
+      "description": "III Year ADS students secured Front End Developer internships at bFacet with a monthly stipend of ₹6000."
+    },
+    {
+      "title": "Student Internship",
+      "name": "Aadhityan S and Aishvariyaa J",
+      "description": "III Year ADS students secured AI Engineer internships at Inspoworks Technologies with a monthly stipend of ₹5000."
+    },
+    {
+      "title": "Student Internship",
+      "name": "Govindraj S",
+      "description": "IV Year ADS student Govindraj S secured a Data Science Engineer internship at FarmwiseAI Pvt Ltd with a stipend of ₹10,000 per month."
+    },
+    {
+      "title": "Student Internship",
+      "name": "Mohammed Habib, Lankesh M, Aravinnth",
+      "description": "III Year ADS students were selected as Engineering Interns at Skypler with a monthly stipend of ₹15,000."
+    },
+    {
+      "title": "Student Internship",
+      "name": "Krithika D H",
+      "description": "III Year ADS student Krithika D H secured an Engineering Intern position at EY Global Delivery Services with a monthly stipend of ₹23,000."
+    },
+    {
+      "title": "International Expert Talk",
+      "name": "Barbora Svobodova and Martin Krejci",
+      "description": "An international expert talk titled 'Applied AI Automation in Business' was conducted online by speakers from AIBIZElevate, Czech Republic."
+    },
+    {
+      "title": "Research Centre Inspection",
+      "name": "Anna University Committee",
+      "description": "A research centre recognition inspection was conducted by Anna University experts Dr. C. Valliyammai, Dr. S. Sudha, and Dr. R. Arockia Xavier Annie."
+    },
+    {
+      "title": "Education Conclave",
+      "name": "Dr. R. Priscilla",
+      "description": "Dr. R. Priscilla attended the AI Pragati Education Conclave organized with Intel, HPE, and EdGate Technologies focusing on AI in education."
+    },
+    {
+  "newsletter": [
+    {
+      "title": "Student Achievement",
+      "name": "Ayisha Nasreen N",
+      "description": "Ayisha Nasreen N, II Year ADS student, successfully completed Java Training conducted at St. Joseph’s Institute of Technology with course material from EduPyramids, SINE IIT Bombay. She earned 4 academic credits with a score of 57.50%."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "Harini P",
+      "description": "Harini P, III Year ADS student, earned the Microsoft Certified Azure AI Fundamentals certification on 6 February 2026, validating her foundational knowledge of Artificial Intelligence and Microsoft Azure AI services."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "Alex Rohith",
+      "description": "Alex Rohith, III Year ADS student, earned the Microsoft Certified Azure AI Fundamentals certification on 6 February 2026 demonstrating his understanding of AI concepts and Microsoft Azure AI services."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "Sanjay V and Varshini A",
+      "description": "III Year ADS students Sanjay V and Varshini A completed the Gen AI 101 course under the FutureSkills Prime initiative by NASSCOM on 6 February 2026, gaining foundational knowledge in Generative AI."
+    },
+    {
+      "title": "Student Achievement",
+      "name": "Joshva D",
+      "description": "Joshva D completed the RPA Foundations and Hands-on Workshop conducted by NxtWave, gaining practical knowledge in Robotic Process Automation including automation logic design, Excel data handling, loops, and bot deployment."
+    },
+    {
+      "title": "Hackathon Achievement",
+      "name": "Reginald Alfret V, Harshitha Shree S, Abishek D",
+      "description": "The team secured First Place at Rehab Tech Challenge 2026 hackathon held at SRM Institute of Science and Technology on 06 February 2026 and won a cash prize of ₹3000."
+    },
+    {
+      "title": "Technical Symposium Achievement",
+      "name": "Rithika M and Sadhana J",
+      "description": "II Year ADS students secured First Place in the Logo Vision event at Trident 2K26 National Level Technical Symposium conducted by Velammal Institute of Technology."
+    },
+    {
+      "title": "Cybersecurity Competition",
+      "name": "Stalin S, Janish Andrin, Chris Noble",
+      "description": "The team won First Place in the H4CK_077 CTF competition at Cyber Xelerate 3.0 National Level Symposium held at RMK College of Engineering and Technology and received ₹1500 prize."
+    },
+    {
+      "title": "Coding Competition",
+      "name": "Srivatsan Muruganandham and Vijaya Raghavan V",
+      "description": "II Year ADS students secured First Place in Blind Coding event at Technox 3.0 Agni Fest 2026 conducted by Agni College of Technology."
+    },
+    {
+      "title": "Technical Symposium Achievement",
+      "name": "Subashree",
+      "description": "II Year ADS student Subashree secured Third Place in the Paperix event at Technox 3.0 Agni Fest 2026 conducted by Agni College of Technology."
+    },
+    {
+      "title": "UI/UX Competition",
+      "name": "Sarumadhi C and Varsha D",
+      "description": "II Year ADS students secured Second Place in the UI/UX event at the International Symposium Pinnacle 2026 organized by Easwari Engineering College."
+    },
+    {
+      "title": "Internal Hackathon",
+      "name": "Sharmila O, Reshma M, Saravanan N, Joshva D, Stevia S, Ramya R",
+      "description": "III Year ADS students secured a Top 6 position and won ₹3000 for the project 'AI Based Digital Twin for Factory Optimization' at Blaze A Trail 3.0 Internal Hackathon."
+    },
+    {
+      "title": "Internal Hackathon",
+      "name": "Akshyram M, Archana R, Harinin P, Aagnes Precella T",
+      "description": "III Year ADS students secured Top Performer position among 60 teams and won ₹3000 for the project 'Glance-i AI (Assistant for Cataract Surgery)' at Blaze A Trail 3.0 Internal Hackathon."
+    },
+    {
+      "title": "Technical Symposium Achievement",
+      "name": "Jeevika A, Hemanth R, Abishek D, Hariharan KS, Hariprasath SK",
+      "description": "II Year ADS students secured First Place in Datronix 2026 Paper Presentation event at Easwari Engineering College and received ₹1000 cash prize."
+    },
+    {
+      "title": "Cybersecurity Competition",
+      "name": "Stalin S and Janish Andrin",
+      "description": "III Year ADS students secured Second Place in Cybertron CTF competition conducted at New Prince Shri Bhavani College of Engineering and Technology winning ₹3000."
+    },
+    {
+      "title": "Technical Pitch Competition",
+      "name": "Subasree S and Veena B",
+      "description": "Students secured Second Prize at Pitch2Prototype Technical Pitching Competition conducted at St. Joseph’s Institute of Technology and won ₹2000."
+    },
+    {
+      "title": "Memorandum of Understanding",
+      "name": "Princeton Medical Systems",
+      "description": "The department signed an MoU with Princeton Medical Systems on 03 February 2026 to strengthen healthcare technology collaboration and provide research opportunities."
+    },
+    {
+      "title": "Memorandum of Understanding",
+      "name": "Edinz Tech Private Limited",
+      "description": "An MoU was signed with Edinz Tech Private Limited on 04 February 2026 to enhance industry-academia collaboration and practical learning opportunities."
+    },
+    {
+      "title": "Placement",
+      "name": "Rohit Surya A T",
+      "description": "Rohit Surya A T from the 2023–2027 batch secured a placement at EdgeVerve Systems Limited (Infosys Company) as Product Development Associate with a salary package of 8 LPA."
+    },
+    {
+      "title": "Placement",
+      "name": "Meena Loshini R, Damodaran A, Karthik Kumar K, Kishore A",
+      "description": "Students from batch 2022–2026 secured placements at Embrizon Technologies as Business Development Executives with salary packages ranging from 4.5 LPA to 9 LPA."
+    },
+    {
+      "title": "Internship",
+      "name": "Sherin Riya S",
+      "description": "Sherin Riya S secured an internship at Valeo India Private Limited as an Engineering Intern for 11 months with a monthly stipend of ₹15,000."
+    },
+    {
+      "title": "Internship",
+      "name": "Madhumitha G and Rohitha R",
+      "description": "Students secured internships at Erytos Technologies Pvt Ltd with roles in AI/ML Development and UI/UX Development with ₹5000 monthly stipend and ₹15000 retention bonus."
+    },
+    {
+      "title": "Internship",
+      "name": "Ashlin John J",
+      "description": "Ashlin John J secured an internship at Codagam Software Labs Private Limited as an AI/Software Intern with a monthly stipend of ₹5000."
+    },
+    {
+      "title": "Student Patent",
+      "name": "III Year ADS Students",
+      "description": "A patent titled 'Hybrid AI Models Combining Machine Learning and Deep Neural Networks' was published on 13 February 2026 by III Year ADS students focusing on improving predictive performance using hybrid AI models."
+    },
+    {
+      "title": "Staff Achievement",
+      "name": "J Gold Beulah Patturose",
+      "description": "Published research paper titled 'A Novel Triple-Band MIMO Antenna for Multi-Frequency Wireless Applications' in the journal Engineering Research Express."
+    },
+    {
+    "title": "Seera Classes",
+    "name": "II Year ADS",
+    "description": "Seera Classes were conducted for II Year Artificial Intelligence and Data Science students at St. Joseph’s Institute of Technology on February 16, 2024. The session focused on strengthening academic understanding and improving subject knowledge through interactive classroom learning."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "II Year ADS",
+    "description": "Seera Classes were conducted for II Year Artificial Intelligence and Data Science students at St. Joseph’s Institute of Technology on February 23, 2024. Faculty members guided students through subject discussions and problem-solving sessions to enhance their learning experience."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were organized for III Year Artificial Intelligence and Data Science students at St. Joseph’s Institute of Technology on February 28, 2024. The session focused on strengthening conceptual understanding and academic preparation."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were conducted for III Year Artificial Intelligence and Data Science students on March 6, 2024. The session included interactive learning and discussions aimed at improving technical knowledge and classroom engagement."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were held for III Year Artificial Intelligence and Data Science students on March 13, 2024. The classes focused on collaborative learning, discussions, and strengthening core academic concepts."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "II Year ADS",
+    "description": "Seera Classes were conducted for II Year Artificial Intelligence and Data Science students on March 15, 2024. The session emphasized academic development and active student participation in classroom learning."
+  },
+  {
+    "title": "Programming Practices and Group Discussion",
+    "name": "III Year ADS",
+    "description": "A Programming Practices and Group Discussion session was conducted for III Year Artificial Intelligence and Data Science students on March 20, 2024. The event encouraged students to improve coding skills, teamwork, and analytical thinking through practical exercises and discussions."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "II Year ADS",
+    "description": "Seera Classes were organized for II Year Artificial Intelligence and Data Science students on March 21, 2024. The session helped students enhance their academic understanding and classroom participation."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were conducted for III Year Artificial Intelligence and Data Science students on April 3, 2024. Faculty members guided students through subject explanations and interactive learning activities."
+  },
+  {
+    "title": "Seera Classes – Aptitude Training",
+    "name": "II Year ADS",
+    "description": "Seera Classes focused on aptitude training for II Year Artificial Intelligence and Data Science students on April 5, 2024. Topics covered included averages and percentages, speed and distance, sequence and series, calendar problems, and ratio."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "II Year ADS",
+    "description": "Seera Classes were conducted for II Year Artificial Intelligence and Data Science students on April 12, 2024. The session aimed to strengthen subject knowledge through classroom teaching and interactive learning."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were conducted for III Year Artificial Intelligence and Data Science students on February 28, 2025. The session focused on academic improvement, classroom discussions, and concept clarification."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were organized for III Year Artificial Intelligence and Data Science students on March 6, 2025. The session helped students strengthen their academic knowledge through guided learning."
+  },
+  {
+    "title": "Seera Classes",
+    "name": "III Year ADS",
+    "description": "Seera Classes were conducted for III Year Artificial Intelligence and Data Science students on March 13, 2025. Faculty members guided students through collaborative learning sessions and academic discussions."
+  } ,
+    {
+      "title": "Staff Achievement",
+      "name": "D Asha",
+      "description": "Published research paper titled 'DeepFakeGuard: A Deep Transfer Learning Framework for Accurate Video Deepfake Detection' in ITM Web of Conferences."
+    },
+    {
+      "title": "Staff Achievement",
+      "name": "P Vinoth Kumar",
+      "description": "Published research on Meerkat Optimizer, a swarm intelligence algorithm for optimizing network coverage in wireless sensor networks."
+    }
+  ]
+}
+  ]
+}
+]
+]
+]
+  ]
+}
